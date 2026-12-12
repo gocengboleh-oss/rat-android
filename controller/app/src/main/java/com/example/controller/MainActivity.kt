@@ -12,7 +12,7 @@ class MainActivity : AppCompatActivity() {
     private lateinit var tvLog: TextView
     private lateinit var tvTargetDevice: TextView
     private var targetDevice = ""
-    private val broker = "tcp://broker.hivemq.com:1883"
+    private val broker = "tcp://test.mosquitto.org:1883"
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
