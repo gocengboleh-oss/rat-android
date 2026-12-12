@@ -1,0 +1,33 @@
+name: Build RAT APKs
+on:
+  push:
+    branches: [ main ]
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Set up JDK 17
+        uses: actions/setup-java@v4
+        with:
+          java-version: '17'
+          distribution: 'temurin'
+      - name: Build Agent
+        run: |
+          cd agent
+          chmod +x gradlew
+          ./gradlew assembleDebug
+      - name: Build Controller
+        run: |
+          cd controller
+          chmod +x gradlew
+          ./gradlew assembleDebug
+      - name: Upload APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: APK-Builds
+          path: |
+            agent/app/build/outputs/apk/debug/*.apk
+            controller/app/build/outputs/apk/debug/*.apk
