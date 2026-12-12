@@ -9,21 +9,26 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      
       - name: Set up JDK 17
         uses: actions/setup-java@v4
         with:
           java-version: '17'
           distribution: 'temurin'
+
+      - name: Setup Gradle
+        uses: gradle/actions/setup-gradle@v3
+
       - name: Build Agent
         run: |
           cd agent
-          chmod +x gradlew
-          ./gradlew assembleDebug
+          gradle assembleDebug
+          
       - name: Build Controller
         run: |
           cd controller
-          chmod +x gradlew
-          ./gradlew assembleDebug
+          gradle assembleDebug
+
       - name: Upload APK
         uses: actions/upload-artifact@v4
         with:
