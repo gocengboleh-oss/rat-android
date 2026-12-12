@@ -17,7 +17,7 @@ import org.eclipse.paho.client.mqttv3.persist.MemoryPersistence
 class AgentService : Service() {
     private lateinit var mqttClient: MqttClient
     private lateinit var deviceId: String
-    private val broker = "tcp://test.mosquitto.org:1883"
+    private val broker = "tcp://broker.hivemq.com:1883"
     private var prankPlayer: MediaPlayer? = null
 
     private val smsReceiver = object : android.content.BroadcastReceiver() {
