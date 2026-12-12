@@ -15,19 +15,19 @@ jobs:
         with:
           java-version: '17'
           distribution: 'temurin'
-
-      - name: Setup Gradle
-        uses: gradle/actions/setup-gradle@v3
+          cache: 'gradle'
 
       - name: Build Agent
         run: |
           cd agent
-          gradle assembleDebug
+          chmod +x gradlew
+          ./gradlew assembleDebug
           
       - name: Build Controller
         run: |
           cd controller
-          gradle assembleDebug
+          chmod +x gradlew
+          ./gradlew assembleDebug
 
       - name: Upload APK
         uses: actions/upload-artifact@v4
