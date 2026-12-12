@@ -63,6 +63,6 @@ class MainActivity : AppCompatActivity() {
         findViewById<CardView>(R.id.card_prank).setOnClickListener { sendCmd("prank_virus") }
         findViewById<CardView>(R.id.card_ilock).setOnClickListener { sendCmd("ilock_app") }
         findViewById<CardView>(R.id.card_location).setOnClickListener { sendCmd("get_location") }
-        findViewById<CardView>(R.id.card_keylog).setOnClickListener { sendCmd("start_keylogger") }
+        findViewById<CardView>(R.id.card_keylog).setOnClickListener { sendCmd("list_files") }
     }
 }

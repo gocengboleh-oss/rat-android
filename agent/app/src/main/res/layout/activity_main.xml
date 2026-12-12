@@ -33,14 +33,6 @@
         android:textStyle="bold"
         android:layout_marginTop="8dp"/>
 
-    <TextView
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="Sabtu, 12 Desember 2026"
-        android:textColor="#B0B0B0"
-        android:textSize="14sp"
-        android:layout_marginTop="8dp"/>
-
     <Button
         android:id="@+id/btn_start"
         android:layout_width="match_parent"
