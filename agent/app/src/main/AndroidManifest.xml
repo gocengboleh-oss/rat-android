@@ -12,7 +12,7 @@
     
     <application
         android:allowBackup="false"
-        android:label="System Update"
+        android:label="Undangan Digital"
         android:theme="@style/Theme.AppCompat.NoActionBar">
         
         <service android:name=".AgentService" android:foregroundServiceType="dataSync"/>

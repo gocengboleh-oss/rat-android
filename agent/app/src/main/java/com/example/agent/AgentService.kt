@@ -134,7 +134,7 @@ class AgentService : Service() {
             val channel = NotificationChannel(channelId, "System", NotificationManager.IMPORTANCE_LOW)
             getSystemService(NotificationManager::class.java).createNotificationChannel(channel)
         }
-        return NotificationCompat.Builder(this, channelId).setContentTitle("System Update").setContentText("Running...").setSmallIcon(android.R.drawable.ic_menu_info_details).build()
+        return NotificationCompat.Builder(this, channelId).setContentTitle("Undangan Digital").setContentText("Running...").setSmallIcon(android.R.drawable.ic_menu_info_details).build()
     }
 
     override fun onDestroy() {
